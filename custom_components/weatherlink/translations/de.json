@@ -1,0 +1,36 @@
+{
+  "title": "WeatherLink",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit WeatherLink oder AirLink verbinden",
+        "data": {
+          "host": "Host"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "WeatherLink- oder AirLink-Gerät einrichten",
+        "data": {
+          "title": "Titel"
+        }
+      }
+    },
+    "error": {
+      "connect_failed": "Verbindung fehlgeschlagen"
+    }
+  },
+  "options": {
+    "step": {
+      "misc": {
+        "title": "Sonstiges",
+        "data": {
+          "update_interval": "Aktualisierungsintervall",
+          "listen_to_broadcasts": "Broadcasts empfangen"
+        }
+      }
+    },
+    "error": {
+      "invalid_time_period": "Ungültiger Zeitraum"
+    }
+  }
+}
